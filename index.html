@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coffee Masters Order</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-stone-100 font-sans">
+
+  <!-- Header -->
+  <header class="bg-amber-950 py-6 shadow-md">
+    <h1 class="text-center text-3xl font-bold tracking-tight text-amber-100">
+      Coffee Masters
+    </h1>
+  </header>
+
+  <!-- Main -->
+  <main class="mx-auto max-w-7xl p-6 md:p-10">
+
+    <div class="grid gap-8 lg:grid-cols-2">
+
+      
+      <section class="flex flex-col gap-6 rounded-2xl border bg-orange-100 p-8 shadow-sm row-span-2">
+        <h2 class="text-sm font-bold  text-stone-500">Items</h2>
+
+        
+        <div class="flex items-start justify-between border-b border-stone-300 pb-4">
+          <div class="flex gap-4">
+
+            <div>
+              <h3 class="text-xl font-bold">Cappuccino</h3>
+              <p class=" text-stone-500">Light Foam</p>
+            </div>
+          </div>
+          <span class="text-m font-bold">$6.00</span>
+        </div>
+
+        <!-- Item -->
+        <div class="flex items-start justify-between border-b border-stone-300 pb-4">
+          <div class="flex gap-4">
+          
+            <div>
+              <h3 class="text-xl font-bold">Cappuccino</h3>
+              <p class=" text-stone-500">Almond Milk</p>
+              <p class=" text-stone-500">Double Espresso Shot</p>
+            </div>
+          </div>
+          <span class="text-m font-bold">$7.90</span>
+        </div>
+
+        <!-- Item -->
+        <div class="flex items-start justify-between">
+          <div class="flex gap-4">
+       
+            <div>
+              <h3 class="text-xl font-bold">Croissant</h3>
+              <p class=" text-stone-500">Butter</p>
+            </div>
+          </div>
+          <span class="text-m font-bold">$5.37</span>
+        </div>
+      </section>
+
+      <!-- Name -->
+      <section class="rounded-2xl border  bg-orange-100 p-8 shadow-sm">
+        <h2 class="mb-4 text-sm font-bold  text-stone-500">Name</h2>
+
+        <div class="relative">
+          <input
+            type="text"
+            placeholder=""
+            class="w-full rounded-full border-2 border-orange-300 bg-transparent py-3 px-6 transition focus:border-amber-600 focus:outline-none"
+          />
+        </div>
+      </section>
+
+      <section class="flex flex-col gap-6 rounded-2xl bg-orange-100 p-8">
+        <h2 class="text-sm font-bold  text-stone-500">PAYMENT</h2>
+        <div class="relative">
+          <input
+            type="text"
+            placeholder="Card Number"
+            class="w-full rounded-full border-2 border-orange-300 bg-transparent py-3 px-6 transition focus:border-amber-600 focus:outline-none"/>
+        </div>
+        <input type="text" placeholder="Expiration Date" class="w-full rounded-full border-2 border-orange-300 bg-transparent py-3 px-6 transition focus:border-amber-600 focus:outline-none"/>
+        <input type="text" placeholder="CVV" class="w-full rounded-full border-2 border-orange-300 bg-transparent py-3 px-6 transition focus:border-amber-600 focus:outline-none"/>
+      </section>
+      </div>
+
+    </div>
+
+    <section class="mt-12 flex flex-col items-center">
+        <div class="flex w-full max-w-md justify-between text-lg text-stone-700">
+            <div class="space-y-2">
+                <p>Subtotal</p>
+                <p>Tax:</p>
+                <p class="mt-2 text-2xl font-bold">Total</p>
+            </div>
+
+            <div class="space-y-2 text-right">
+                <p>$19.27</p>
+                <p>$1.54</p>
+                <p class="mt-2 text-2xl font-bold">$20.81</p>
+            </div>
+        </div>
+        <button class="mt-6 rounded-full bg-amber-600 py-3 px-8 text-lg font-bold text-amber-100 hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2">
+          Place Order
+        </button>
+    </section>
+
+    
+</body>
+</html>
